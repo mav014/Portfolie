@@ -1,0 +1,708 @@
+body {
+    margin: 0;
+    background-color: #faf8f5;
+    color: #302825;
+}
+.intro {
+     display: grid;
+     grid-template-columns: 1fr 1.2fr;
+     align-items: center;
+     gap: 48px;
+     padding: 40px 5%;
+ }
+
+.intro > img {
+    display: block;
+    width: 100%;
+    border-radius: 12px;
+}
+
+@media (max-width: 700px) {
+    .intro {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+}
+.knap {
+    display: inline-block;
+    background-color: #ebcdd4;
+    color: #302825;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 0 5%;
+    padding: 20px 0;
+    border-bottom: 1px solid #302825;
+}
+
+header nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+header a {
+    color: inherit;
+    text-decoration: none;
+}
+body {
+    font-family: "DM Sans", Arial, sans-serif;
+}
+
+header > a,
+.intro h1 {
+    font-family: "Instrument Serif", Georgia, serif;
+    font-weight: 400;
+}
+
+header > a {
+    font-size: 30px;
+}
+
+.intro h1 {
+    font-size: clamp(36px, 5vw, 72px);
+    line-height: 1.05;
+    margin: 0 0 20px;
+}
+.projekt {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 32px;
+    margin: 0 5%;
+    padding: 32px 0;
+    border-top: 1px solid #302825;
+}
+
+.projekt > img {
+    display: block;
+    width: 100%;
+}
+
+@media (max-width: 700px) {
+    .projekt {
+        grid-template-columns: 1fr;
+    }
+}
+.macbook {
+    position: relative;
+    min-width: 0;
+}
+
+.macbook > img {
+    display: block;
+    width: 100%;
+}
+.macbook > video {
+    position: absolute;
+    top: 8%;
+    left: 15%;
+    width: 70%;
+    height: 66%;
+    object-fit: cover;
+}
+.projekt h2 {
+    font-family: "Instrument Serif", Georgia, serif;
+    font-size: 56px;
+    font-weight: 400;
+    line-height: 1;
+    margin: 0 0 16px;
+}
+.projekt {
+    position: relative;
+    isolation: isolate;
+    align-items: start;
+}
+
+.projekt::before {
+    content: "";
+    position: absolute;
+    top: 32px;
+    left: 0;
+    right: 0;
+    height: 96px;
+    background-color: #efe6dd;
+    z-index: -1;
+}
+
+.projekt > div:first-child {
+    padding: 0 20px;
+}
+
+.projekt h2 {
+    display: flex;
+    align-items: center;
+    min-height: 96px;
+    margin: 0;
+    font-size: clamp(32px, 4vw, 48px);
+}
+
+.projekt p {
+    margin: 40px 0 28px;
+}
+
+.projekt .macbook {
+    width: 88%;
+    margin: 24px auto 0;
+}
+.intro-tekst .knap,
+.projekt .knap {
+    display: block;
+    width: fit-content;
+    margin: 32px auto 0;
+    transform: translateX(-60px);
+    }
+}
+.intro-tekst .knap,
+.projekt .knap {
+    transform: none;
+}
+
+@media (min-width: 701px) {
+    .projekt-kerastase > .telefon {
+        order: -1;
+        transform: translateX(-50px);
+    }
+}
+.projekt-kerastase > .telefon {
+    width: min(100%, 300px);
+    justify-self: center;
+}
+
+@media (min-width: 701px) {
+    .projekt-kerastase > .telefon {
+        order: -1;
+    }
+}
+.telefon {
+    position: relative;
+}
+
+.telefon > img {
+    display: block;
+    width: 100%;
+}
+
+.telefon > video {
+    position: absolute;
+    top: 10%;
+    left: 22.1%;
+    width: 56%;
+    height: 80%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.case-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 280px) minmax(0, 1fr);
+    gap: 48px;
+    margin: 0 5%;
+    padding: 24px;
+    background: linear-gradient(
+            to bottom,
+            transparent 112px,
+            #efe6dd 112px 224px,
+            transparent 224px
+    );
+}
+
+.case-intro > video {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+}
+
+.case-intro-tekst {
+    padding-top: 40px;
+}
+
+.case-intro-tekst > a {
+    display: inline-block;
+    color: inherit;
+    line-height: 24px;
+    margin-bottom: 24px;
+}
+
+.case-titel {
+    min-height: 112px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-family: "Instrument Serif", Georgia, serif;
+}
+
+.case-titel h1 {
+    margin: 0;
+    font-size: clamp(36px, 5vw, 60px);
+    font-weight: 400;
+    line-height: 1;
+}
+
+.case-titel p {
+    margin: 6px 0 0;
+    font-size: 24px;
+}
+
+@media (max-width: 700px) {
+    .case-intro {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        background: none;
+        padding-inline: 0;
+    }
+
+    .case-intro-tekst {
+        padding-top: 0;
+    }
+
+    .case-titel {
+        background: #efe6dd;
+        padding-inline: 16px;
+    }
+}
+.case-kort {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin: 0 5% 32px;
+}
+
+.case-kort article {
+    background: #efe6dd;
+    padding: 20px;
+}
+
+.case-kort h2 {
+    font: 400 28px "Instrument Serif", Georgia, serif;
+    margin: 0 0 8px;
+}
+
+.case-kort p {
+    margin: 0;
+}
+
+@media (max-width: 700px) {
+    .case-kort {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+}
+.case-proces {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr 1.4fr;
+    gap: 20px;
+    margin: 0 5% 32px;
+}
+
+.case-proces h2 {
+    font: 400 28px "Instrument Serif", Georgia, serif;
+    margin: 0 0 8px;
+}
+
+.case-proces p {
+    margin: 0;
+}
+
+.case-proces img {
+    display: block;
+    width: 90%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+@media (max-width: 700px) {
+    .case-proces {
+        grid-template-columns: 1fr;
+    }
+}
+.case-afslutning article:first-child {
+    background: #ebcdd4;
+}
+
+@media (min-width: 701px) {
+    .case-afslutning {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+.case-tilbage {
+    display: flex;
+    justify-content: flex-end;
+    margin: 0 0 32px;
+    padding: 16px 24px;
+    background: #ebcdd4;
+}
+
+.case-tilbage a {
+    color: inherit;
+}
+.haeklelyst-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr);
+    align-items: start;
+    gap: 24px;
+    margin: 24px 5% 32px;
+    padding: clamp(20px, 4vw, 48px);
+    background: #efe6dd;
+}
+
+.haeklelyst-intro a {
+    color: inherit;
+}
+
+.haeklelyst-intro h1 {
+    font: 400 clamp(40px, 5vw, 64px) / 1 "Instrument Serif", Georgia, serif;
+    margin: 32px 0 8px;
+}
+
+.haeklelyst-intro p {
+    font: 400 26px "Instrument Serif", Georgia, serif;
+    margin: 0;
+}
+
+@media (max-width: 700px) {
+    .haeklelyst-intro {
+        grid-template-columns: 1fr;
+    }
+}
+.case-proces .style-tile {
+    aspect-ratio: auto;
+    height: auto;
+    object-fit: contain;
+}
+.haeklelyst-detaljer {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 24px;
+    margin: 0 5% 32px;
+}
+
+.haeklelyst-detaljer .case-proces,
+.haeklelyst-detaljer .case-afslutning {
+    grid-template-columns: 1fr;
+    margin: 0;
+}
+
+.haeklelyst-detaljer .case-afslutning {
+    margin-top: 36px;
+}
+
+.haeklelyst-detaljer .style-tile {
+    width: 90%;
+}
+
+@media (max-width: 700px) {
+    .haeklelyst-detaljer {
+        grid-template-columns: 1fr;
+    }
+
+    .haeklelyst-detaljer .case-afslutning {
+        margin-top: 0;
+    }
+}
+.projektoversigt {
+    margin: 32px 5% 48px;
+}
+
+.projektoversigt-titel {
+    background: #efe6dd;
+    padding: 16px 20px;
+    margin-bottom: 28px;
+}
+
+.projektoversigt h1,
+.projektoversigt h2,
+.projektoversigt-titel p {
+    font-family: "Instrument Serif", Georgia, serif;
+    font-weight: 400;
+    margin: 0;
+}
+
+.projektoversigt h1 {
+    font-size: clamp(40px, 5vw, 64px);
+    line-height: 1;
+}
+
+.projektoversigt-titel p {
+    font-size: 24px;
+    margin-top: 6px;
+}
+
+.projektoversigt-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.projektkort {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #efe6dd;
+    color: inherit;
+    text-decoration: none;
+}
+
+.projektkort img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.projektkort-tekst {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 14px;
+}
+
+.projektkort h2 {
+    font-size: 26px;
+}
+
+.projektkort p {
+    margin: 8px 0 16px;
+    font-size: 14px;
+}
+
+.projektkort span {
+    margin-top: auto;
+    text-align: center;
+    font-size: 14px;
+}
+
+.projektkort:hover span,
+.projektkort:focus-visible span {
+    text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+    .projektoversigt-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .projektkort {
+        transition: transform 150ms ease-out;
+    }
+
+    .projektkort:hover {
+        transform: scale(1.03);
+    }
+}
+.telefon-nike-lille {
+    width: min(100%, 240px);
+}
+
+.telefon-nike-lille > img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+}
+@media (min-width: 701px) {
+    .nike-viral {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 240px;
+        gap: 24px;
+        align-items: start;
+    }
+
+    .nike-viral > .telefon-nike-lille {
+        grid-column: 2;
+        grid-row: 1;
+        justify-self: end;
+        transform: translateX(-80px);
+    }
+}
+.nike-viral > div:first-child {
+    max-width: 46ch;
+}
+.nike-nederst {
+    display: grid;
+    gap: 24px;
+    margin: 0 5% 32px;
+}
+
+.nike-nederst .nike-viral,
+.nike-nederst .case-afslutning {
+    grid-template-columns: minmax(0, 1fr);
+    margin: 0;
+}
+
+.nike-nederst .telefon-nike-lille {
+    grid-column: auto;
+    grid-row: auto;
+    justify-self: start;
+    transform: none;
+}
+
+@media (min-width: 900px) {
+    .nike-nederst {
+        grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+        align-items: start;
+    }
+
+    .nike-nederst .nike-viral {
+        grid-template-columns: minmax(0, 1fr) clamp(120px, 16vw, 200px);
+        align-items: center;
+    }
+}
+.om-mig {
+    margin: 32px 5% 48px;
+}
+
+.om-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+    gap: 48px;
+    padding: 0 24px;
+    background: linear-gradient(
+            to bottom,
+            transparent 24px,
+            #efe6dd 24px 136px,
+            transparent 136px
+    );
+}
+
+.om-tekst {
+    padding-top: 24px;
+}
+
+.om-tekst h1 {
+    display: flex;
+    align-items: center;
+    min-height: 112px;
+    margin: 0;
+    font: 400 clamp(36px, 5vw, 64px) / 1 "Instrument Serif", Georgia, serif;
+}
+
+.om-tekst .knap {
+    display: block;
+    width: fit-content;
+    margin: 40px auto 0;
+}
+
+.om-portraet {
+    display: block;
+    width: 80%;
+    aspect-ratio: 9 / 10;
+    object-fit: cover;
+}
+
+.om-baggrund {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 36px;
+    padding-top: 24px;
+    border-top: 1px solid #302825;
+}
+
+.om-baggrund > div {
+    padding: 0 24px;
+}
+
+.om-baggrund > div + div {
+    border-left: 1px solid #302825;
+}
+
+.om-baggrund h2 {
+    margin: 0 0 8px;
+    font: 400 28px "Instrument Serif", Georgia, serif;
+}
+
+.om-baggrund p {
+    margin: 0;
+}
+
+@media (max-width: 700px) {
+    .om-intro,
+    .om-baggrund {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .om-intro {
+        padding: 0;
+        background: none;
+    }
+
+    .om-tekst {
+        padding-top: 0;
+    }
+
+    .om-tekst h1 {
+        min-height: 0;
+        padding: 16px;
+        background: #efe6dd;
+    }
+
+    .om-baggrund > div + div {
+        border-left: 0;
+    }
+}
+.projekt.projekt-kontakt {
+    grid-template-columns: 1fr;
+}
+
+.kontakt-indhold {
+    display: grid;
+    gap: 20px;
+    padding: 28px 0 16px;
+    align-items: start;
+}
+
+.kontakt-indhold > p {
+    margin: 0;
+    max-width: 42ch;
+}
+
+.kontakt-links {
+    display: grid;
+    gap: 12px;
+    padding: 20px 24px;
+    background: #ebcdd4;
+    border-radius: 8px;
+    font-style: normal;
+    overflow-wrap: anywhere;
+}
+
+.kontakt-links a {
+    color: inherit;
+    text-underline-offset: 3px;
+}
+
+@media (min-width: 701px) {
+    .kontakt-indhold {
+        grid-template-columns: 1fr minmax(0, 340px);
+        gap: 40px;
+    }
+}
+.projekt-kontakt .kontakt-indhold {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 24px 0 32px;
+}
+
+.projekt-kontakt .kontakt-links {
+    width: fit-content;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+header nav a[aria-current="page"] {
+    text-decoration: underline;
+    text-decoration-color: #ebcdd4;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 7px;
+}
