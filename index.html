@@ -14,7 +14,7 @@
   <nav aria-label="Hovedmenu">
     <a href="projekter.html">Projekter</a>
     <a href="om-mig.html">Om mig</a>
-    <a href="index.html?til=kontakt">Kontakt</a>
+    <a href="#kontakt">Kontakt</a>
   </nav>
 </header>
 <main>
@@ -50,7 +50,8 @@
               aria-label="Video fra Kérastase-pop-up"
               autoplay muted loop playsinline
       ></video>
-    </div>  </section>
+    </div>
+  </section>
   <section class="projekt">
     <div>
       <h2>Se alle mine projekter</h2>
@@ -64,7 +65,7 @@
              autoplay muted loop playsinline></video>
     </a>
   </section>
-  <section id="kontakt" class="projekt projekt-kontakt">
+  <section tabindex="-1" id="kontakt" class="projekt projekt-kontakt">
     <div>
       <h2>Kontakt mig</h2>
 
@@ -81,20 +82,9 @@
   </section>
 </main>
 <script>
-  const parametre = new URLSearchParams(window.location.search);
-  const kontakt = document.getElementById("kontakt");
-
-  if (parametre.get("til") === "kontakt" && kontakt) {
-    const mindreBevaegelse = window.matchMedia(
-            "(prefers-reduced-motion: reduce)"
-    ).matches;
-
-    setTimeout(() => {
-      kontakt.scrollIntoView({
-        behavior: mindreBevaegelse ? "instant" : "smooth"
-      });
-      history.replaceState(null, "", "index.html#kontakt");
-    }, 500);
+  // Bevar tidligere links med ?til=kontakt.
+  if (new URLSearchParams(location.search).get("til") === "kontakt" && !location.hash) {
+    location.replace("index.html#kontakt");
   }
 </script>
 </body>
