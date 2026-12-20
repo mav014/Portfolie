@@ -102,10 +102,10 @@ header > a {
 }
 .macbook > video {
     position: absolute;
-    top: 8%;
-    left: 15%;
-    width: 70%;
-    height: 66%;
+    top: 8.5%;
+    left: 15.4%;
+    width: 69%;
+    height: 65%;
     object-fit: cover;
 }
 .projekt h2 {
@@ -157,12 +157,6 @@ header > a {
     display: block;
     width: fit-content;
     margin: 32px auto 0;
-    transform: translateX(-60px);
-    }
-}
-.intro-tekst .knap,
-.projekt .knap {
-    transform: none;
 }
 
 @media (min-width: 701px) {
@@ -197,7 +191,7 @@ header > a {
     width: 56%;
     height: 80%;
     object-fit: cover;
-    border-radius: 20px;
+    border-radius: 14% / 6.5%;
 }
 .case-intro {
     display: grid;
@@ -700,7 +694,32 @@ header > a {
     max-width: 100%;
     box-sizing: border-box;
 }
-header nav a[aria-current="page"] {
+header nav a,
+.case-tilbage a,
+.haeklelyst-intro a,
+.kontakt-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+}
+
+a:focus-visible {
+    outline: 3px solid #302825;
+    outline-offset: 3px;
+}
+
+.case-kort {
+    overflow-wrap: anywhere;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+header nav a[aria-current="page"],
+body:has(#kontakt:target) header a[href="#kontakt"] {
     text-decoration: underline;
     text-decoration-color: #ebcdd4;
     text-decoration-thickness: 2px;
