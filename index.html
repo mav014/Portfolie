@@ -1,10 +1,101 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="da">
 <head>
-    <meta charset="UTF-8">
-    <title>Title</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Malou Vester | Portfolio</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&amp;family=Instrument+Serif&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+<header>
+  <a href="index.html">Malou Vester</a>
 
+  <nav aria-label="Hovedmenu">
+    <a href="projekter.html">Projekter</a>
+    <a href="om-mig.html">Om mig</a>
+    <a href="index.html?til=kontakt">Kontakt</a>
+  </nav>
+</header>
+<main>
+  <section class="intro">
+    <div class="intro-tekst">
+      <h1>Digitalt design &amp; shortform content</h1>
+      <p>Jeg udvikler visuelle koncepter og SoMe-content til beautybrands.</p>
+      <a class="knap" href="projekter.html">Se mine projekter</a>
+    </div>
+    <img src="assets/images/kerasatse-collage.png" alt="Tre billeder fra Kérastases pop-up-event">
+  </section>
+  <section class="projekt">
+    <div>
+      <h2>Hæklelyst</h2>
+      <p>Et digitalt hækleunivers, hvor du kan finde din næste opskrift.</p>
+      <a class="knap" href="haeklelyst.html">Hæklelyst</a>
+    </div>
+    <div class="macbook">
+      <img src="assets/images/Macbook.png" alt="">
+      <video src="assets/videos/haeklelyst.mov" aria-label="Skærmoptagelse af Hæklelyst" autoplay muted loop playsinline></video>
+    </div>
+  </section>
+  <section class="projekt projekt-kerastase">
+    <div>
+      <h2>Kérastase pop-up</h2>
+      <p>Et beauty-event fortalt gennem korte klip og voiceover.</p>
+      <a class="knap" href="kerastase.html">Kérastase pop-up</a>
+    </div>
+    <div class="telefon">
+      <img src="assets/images/telefon.png" alt="">
+      <video
+              src="assets/videos/kerastase-video.mov"
+              aria-label="Video fra Kérastase-pop-up"
+              autoplay muted loop playsinline
+      ></video>
+    </div>  </section>
+  <section class="projekt">
+    <div>
+      <h2>Se alle mine projekter</h2>
+      <p>Se mine projekter inden for video og webdesign, og få et indblik i mine valg undervejs.</p>
+      <a class="knap" href="projekter.html">Se mine projekter</a>
+    </div>
+
+    <a class="macbook" href="projekter.html" aria-label="Se alle mine projekter">
+      <img src="assets/images/Macbook.png" alt="">
+      <video src="assets/videos/projekter-scroll.mov"
+             autoplay muted loop playsinline></video>
+    </a>
+  </section>
+  <section id="kontakt" class="projekt projekt-kontakt">
+    <div>
+      <h2>Kontakt mig</h2>
+
+      <div class="kontakt-indhold">
+        <p>Har du en praktikplads eller et projekt, du vil tale med mig om?
+          Så hører jeg gerne fra dig.</p>
+
+        <address class="kontakt-links">
+          <a href="mailto:malouemmav@gmail.com">malouemmav@gmail.com</a>
+          <a href="https://www.tiktok.com/@malouemmav">TikTok · @malouemmav</a>
+        </address>
+      </div>
+    </div>
+  </section>
+</main>
+<script>
+  const parametre = new URLSearchParams(window.location.search);
+  const kontakt = document.getElementById("kontakt");
+
+  if (parametre.get("til") === "kontakt" && kontakt) {
+    const mindreBevaegelse = window.matchMedia(
+            "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    setTimeout(() => {
+      kontakt.scrollIntoView({
+        behavior: mindreBevaegelse ? "instant" : "smooth"
+      });
+      history.replaceState(null, "", "index.html#kontakt");
+    }, 500);
+  }
+</script>
 </body>
 </html>
