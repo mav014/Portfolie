@@ -725,3 +725,9 @@ body:has(#kontakt:target) header a[href="#kontakt"] {
     text-decoration-thickness: 2px;
     text-underline-offset: 7px;
 }
+.haeklelyst-intro p.haeklelyst-beskrivelse {
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-top: 12px;
+}
